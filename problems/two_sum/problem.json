@@ -1,0 +1,39 @@
+{
+  "id": "two_sum",
+  "title": "Two Sum",
+  "description": "Given an array of integers **nums** and an integer **target**, return the indices of the two numbers that add up to target.\n\nYou may assume each input has exactly one solution, and you may not use the same element twice.\n\n**Input Format:**\n- First line: n (array size)\n- Second line: n space-separated integers\n- Third line: target value\n\n**Output Format:**\n- Two space-separated indices (0-indexed)\n\n**Example:**\nInput:\n4\n2 7 11 15\n9\n\nOutput:\n0 1\n\nExplanation: nums[0] + nums[1] = 2 + 7 = 9",
+  "difficulty": "Easy",
+  "category": "Arrays",
+  "tags": [
+    "hash-map",
+    "two-pointers"
+  ],
+  "concepts": [
+    "Hash Map",
+    "Complement Search"
+  ],
+  "hints": [
+    "For each number x, you need to find if (target - x) exists",
+    "A hash map can find elements in O(1) time",
+    "You can build the map while iterating"
+  ],
+  "testCases": [
+    {
+      "id": "1",
+      "input": "4\n2 7 11 15\n9",
+      "expectedOutput": "0 1"
+    },
+    {
+      "id": "2",
+      "input": "3\n3 2 4\n6",
+      "expectedOutput": "1 2"
+    },
+    {
+      "id": "3",
+      "input": "2\n3 3\n6",
+      "expectedOutput": "0 1"
+    }
+  ],
+  "timeLimit": 1000,
+  "memoryLimit": "256 MB"
+}
